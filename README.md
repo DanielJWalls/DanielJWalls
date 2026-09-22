@@ -1,17 +1,17 @@
-## Hi there 👋
+Sixth-form student building infrastructure for UK water/environmental data. Interested in civil engineering, water infrastructure, and rail signalling.
 
-<!--
-**DanielJWalls/DanielJWalls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm building
 
-Here are some ideas to get you started:
+**[WaterWatch](https://water-watch.co.uk)** — a national UK sewage overflow (CSO) monitoring platform, sole developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Tracks 13,000+ monitored sites across 11 water companies (Thames, Yorkshire, Severn Trent, United Utilities, Northumbrian, South West, Southern, Wessex, Anglian, Scottish, Severn Trent Services)
+- Live discharge status, swim safety alerts, weekly national/company-level digests, council-level archives
+- Positioned as a neutral data-accuracy platform, not a campaigning tool
 
+## Tools I work with
+
+`Next.js` · `TypeScript` · `AWS Lambda` · `Cloudflare Workers` · `PostgreSQL` · `Supabase` · `Docker` · `GitHub Actions` .`Python` . `OCI`
+
+## Notes
+
+Built and run solo alongside school. If you're working on UK water data, environmental monitoring, or civil/transport infrastructure, feel free to reach out at Hello@water-watch.co.uk
