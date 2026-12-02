@@ -14,4 +14,4 @@ Sixth-form student building infrastructure for UK water/environmental data. Inte
 
 ## Notes
 
-Built and run solo alongside school. If you're working on UK water data, environmental monitoring, or civil/transport infrastructure, feel free to reach out at Hello@water-watch.co.uk
+Built and run solo alongside school. If you're working on UK water data, environmental monitoring, or civil/transport infrastructure, feel free to reach out at Hello@danielwalls.co.uk
